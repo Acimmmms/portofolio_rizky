@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Web Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== CANVAS BACKGROUND ===== -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- ===== CURSOR ===== -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-outline"></div>
+
+  <!-- ===== PRELOADER ===== -->
+  <div class="preloader" id="preloader">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <div class="loader-ring"></div>
+      <div class="loader-ring"></div>
+      <span class="loader-text">Loading</span>
+    </div>
+  </div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-name">Rizky Kurnia</span>
+        <span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-container">
+      <div class="hero-badge reveal-up">
+        <span class="badge-dot"></span>
+        <span>Rizky Kurnia • NIM: 312310265</span>
+      </div>
+      <h1 class="hero-title reveal-up">
+        Hi, I'm <span class="gradient-text" id="typed-name">Rizky Kurnia</span>
+      </h1>
+      <div class="hero-subtitle reveal-up">
+        <span>I'm a </span>
+        <span class="typewriter" id="typewriter"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-desc reveal-up">
+        Mahasiswa informatika yang bersemangat menciptakan pengalaman digital yang indah, 
+        fungsional, dan berkesan. Spesialis dalam membangun solusi web modern yang elegan.
+      </p>
+      <div class="hero-actions reveal-up">
+        <a href="#projects" class="btn btn-primary">
+          <span>Lihat Karya</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="btn btn-secondary">
+          <span>Hubungi Saya</span>
+        </a>
+      </div>
+      <div class="hero-socials reveal-up">
+        <a href="#" class="social-link" data-tooltip="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="#" class="social-link" data-tooltip="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="#" class="social-link" data-tooltip="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="#" class="social-link" data-tooltip="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-image-wrapper reveal-right">
+        <div class="hero-image-ring ring-1"></div>
+        <div class="hero-image-ring ring-2"></div>
+        <div class="hero-image-ring ring-3"></div>
+        <div class="hero-avatar">
+          <img src="https://api.dicebear.com/7.x/adventurer/svg?seed=Rizky2025&backgroundColor=0f0c29" alt="Avatar" />
+        </div>
+        <div class="float-badge">
+          <span class="float-badge-icon">💻</span>
+          <div>
+            <div class="float-badge-text">Full Stack</div>
+            <div class="float-badge-sub">Developer</div>
+          </div>
+        </div>
+        <div class="float-badge">
+          <span class="float-badge-icon">🚀</span>
+          <div>
+            <div class="float-badge-text">3+ Projects</div>
+            <div class="float-badge-sub">Completed</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Tentang Saya</span>
+        <h2 class="section-title">Who I <span class="gradient-text">Am</span></h2>
+        <p class="section-subtitle">Kenali lebih dekat siapa di balik setiap baris kode</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card reveal-left">
+          <div class="about-image-container">
+            <img src="https://api.dicebear.com/7.x/adventurer/svg?seed=Rizky2025&backgroundColor=0f0c29" alt="Profile" class="about-image"/>
+            <div class="about-image-frame"></div>
+          </div>
+          <div class="about-stats-row">
+            <div class="stat-item">
+              <span class="stat-number" data-count="3">0</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number" data-count="2">0</span>
+              <span class="stat-label">Years Exp</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number" data-count="5">0</span>
+              <span class="stat-label">Technologies</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content reveal-right">
+          <h3 class="about-heading">Developer & <span class="gradient-text">Designer</span></h3>
+          <p class="about-text">
+            Saya adalah Manusia biasa yang memiliki passion besar dalam 
+            pengembangan web. Dengan pengalaman dalam membangun aplikasi web full-stack, saya selalu 
+            berusaha menghadirkan solusi yang tidak hanya fungsional tetapi juga estetis.
+          </p>
+          <p class="about-text">
+            Saya percaya bahwa kode yang baik adalah kode yang bersih, efisien, dan mudah dipelihara. 
+            Setiap proyek yang saya kerjakan adalah kesempatan untuk belajar dan berkembang lebih jauh.
+          </p>
+          <div class="about-info-grid">
+            <div class="info-item">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <div>
+                <span class="info-label">Pendidikan</span>
+                <span class="info-value">S1 Informatika</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fa-solid fa-map-marker-alt"></i>
+              <div>
+                <span class="info-label">Lokasi</span>
+                <span class="info-value">Cibarusah - Bekasi</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fa-solid fa-briefcase"></i>
+              <div>
+                <span class="info-label">Status</span>
+                <span class="info-value">Open to Work</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fa-solid fa-language"></i>
+              <div>
+                <span class="info-label">Bahasa</span>
+                <span class="info-value">Indonesia, English</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fa-solid fa-id-card"></i>
+              <div>
+                <span class="info-label">Nama</span>
+                <span class="info-value">Rizky Kurnia</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fa-solid fa-hashtag"></i>
+              <div>
+                <span class="info-label">NIM</span>
+                <span class="info-value">312310265</span>
+              </div>
+            </div>
+          </div>
+          <a href="#" class="btn btn-primary btn-sm" download>
+            <i class="fa-solid fa-download"></i>
+            <span>Download CV</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Keahlian</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+        <p class="section-subtitle">Teknologi dan tools yang saya kuasai</p>
+      </div>
+
+      <div class="skills-categories reveal-up">
+        <button class="skill-cat active" data-cat="all">All</button>
+        <button class="skill-cat" data-cat="frontend">Frontend</button>
+        <button class="skill-cat" data-cat="backend">Backend</button>
+        <button class="skill-cat" data-cat="tools">Tools</button>
+      </div>
+
+      <div class="skills-grid" id="skills-grid">
+
+        <div class="skill-card reveal-up" data-cat="frontend">
+          <div class="skill-icon" style="--color: #e34c26;">
+            <i class="fa-brands fa-html5"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-header">
+              <span class="skill-name">HTML</span>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="90" style="--skill-color: #e34c26;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal-up" data-cat="frontend">
+          <div class="skill-icon" style="--color: #264de4;">
+            <i class="fa-brands fa-css3-alt"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-header">
+              <span class="skill-name">CSS</span>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="85" style="--skill-color: #264de4;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal-up" data-cat="frontend">
+          <div class="skill-icon" style="--color: #f7df1e;">
+            <i class="fa-brands fa-js"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-header">
+              <span class="skill-name">JavaScript</span>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="80" style="--skill-color: #f7df1e;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal-up" data-cat="frontend">
+          <div class="skill-icon" style="--color: #61dafb;">
+            <i class="fa-brands fa-react"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-header">
+              <span class="skill-name">React.js</span>
+              <span class="skill-pct">65%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="65" style="--skill-color: #61dafb;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal-up" data-cat="backend">
+          <div class="skill-icon" style="--color: #777bb3;">
+            <i class="fa-brands fa-php"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-header">
+              <span class="skill-name">PHP</span>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="85" style="--skill-color: #777bb3;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal-up" data-cat="backend">
+          <div class="skill-icon" style="--color: #00758f;">
+            <i class="fa-solid fa-database"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-header">
+              <span class="skill-name">MySQL</span>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="80" style="--skill-color: #00758f;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal-up" data-cat="backend">
+          <div class="skill-icon" style="--color: #ff2d20;">
+            <i class="fa-solid fa-fire"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-header">
+              <span class="skill-name">Laravel</span>
+              <span class="skill-pct">75%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="75" style="--skill-color: #ff2d20;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal-up" data-cat="backend">
+          <div class="skill-icon" style="--color: #3776ab;">
+            <i class="fa-brands fa-python"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-header">
+              <span class="skill-name">Python</span>
+              <span class="skill-pct">70%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="70" style="--skill-color: #3776ab;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal-up" data-cat="tools">
+          <div class="skill-icon" style="--color: #f24e1e;">
+            <i class="fa-brands fa-figma"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-header">
+              <span class="skill-name">Figma</span>
+              <span class="skill-pct">70%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="70" style="--skill-color: #f24e1e;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal-up" data-cat="tools">
+          <div class="skill-icon" style="--color: #fcc624;">
+            <i class="fa-brands fa-linux"></i>
+          </div>
+          <div class="skill-info">
+            <div class="skill-header">
+              <span class="skill-name">Linux</span>
+              <span class="skill-pct">65%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="65" style="--skill-color: #fcc624;"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Portfolio</span>
+        <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">Beberapa karya terbaik yang pernah saya bangun</p>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card reveal-up">
+          <div class="project-image">
+            <div class="project-img-bg" style="--grad: linear-gradient(135deg, #312e81, #4f46e5, #7c3aed);"></div>
+            <div class="project-overlay">
+              <a href="#" class="project-btn" data-tooltip="Live Demo">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <a href="#" class="project-btn" data-tooltip="Source Code">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+            <div class="project-img-icon">
+              <i class="fa-solid fa-wrench"></i>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">PHP</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Bootstrap</span>
+            </div>
+            <h3 class="project-title">Sistem Bengkel</h3>
+            <p class="project-desc">
+              Aplikasi manajemen bengkel otomotif lengkap dengan fitur SPK, laporan keuangan, 
+              manajemen stok, dan integrasi pembayaran Midtrans.
+            </p>
+            <div class="project-meta">
+              <span><i class="fa-solid fa-calendar-alt"></i> 2025</span>
+              <span class="project-status status-done">Completed</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card reveal-up">
+          <div class="project-image">
+            <div class="project-img-bg" style="--grad: linear-gradient(135deg, #164e63, #0e7490, #22d3ee);"></div>
+            <div class="project-overlay">
+              <a href="#" class="project-btn" data-tooltip="Live Demo">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <a href="#" class="project-btn" data-tooltip="Source Code">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+            <div class="project-img-icon">
+              <i class="fa-solid fa-car"></i>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">PHP</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <h3 class="project-title">Service App</h3>
+            <p class="project-desc">
+              Aplikasi web untuk manajemen servis kendaraan dengan sistem laporan, 
+              manajemen pelanggan, stok suku cadang, dan nota transaksi.
+            </p>
+            <div class="project-meta">
+              <span><i class="fa-solid fa-calendar-alt"></i> 2026</span>
+              <span class="project-status status-progress">In Progress</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card reveal-up">
+          <div class="project-image">
+            <div class="project-img-bg" style="--grad: linear-gradient(135deg, #701a75, #a21caf, #ec4899);"></div>
+            <div class="project-overlay">
+              <a href="#" class="project-btn" data-tooltip="Live Demo">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <a href="#" class="project-btn" data-tooltip="Source Code">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+            <div class="project-img-icon">
+              <i class="fa-solid fa-globe"></i>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JS</span>
+            </div>
+            <h3 class="project-title">Portfolio Website</h3>
+            <p class="project-desc">
+              Website portofolio personal dengan desain modern, animasi halus, 
+              dan tampilan yang responsif di semua ukuran layar.
+            </p>
+            <div class="project-meta">
+              <span><i class="fa-solid fa-calendar-alt"></i> 2026</span>
+              <span class="project-status status-done">Completed</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION / TIMELINE ===== -->
+  <section class="education section" id="education">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Perjalanan</span>
+        <h2 class="section-title">My <span class="gradient-text">Journey</span></h2>
+        <p class="section-subtitle">Pendidikan dan pengalaman yang membentuk saya</p>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-year">2021 — Sekarang</div>
+            <h3 class="timeline-title">S1 Informatika</h3>
+            <p class="timeline-place"><i class="fa-solid fa-building-columns"></i> Universitas / Institut Anda</p>
+            <p class="timeline-desc">
+              Mendalami ilmu komputer, algoritma, pengembangan web, dan rekayasa perangkat lunak. 
+              Aktif dalam proyek praktikum dan KKP.
+            </p>
+            <div class="timeline-tags">
+              <span class="tag">Web Dev</span>
+              <span class="tag">Database</span>
+              <span class="tag">Algoritma</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-right">
+          <div class="timeline-dot">
+            <i class="fa-solid fa-briefcase"></i>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-year">2025</div>
+            <h3 class="timeline-title">Kerja Praktik / KKP</h3>
+            <p class="timeline-place"><i class="fa-solid fa-building"></i> Tempat KKP Anda</p>
+            <p class="timeline-desc">
+              Membangun aplikasi manajemen servis kendaraan berbasis web. Berpengalaman dalam 
+              pengembangan sistem informasi dari analisis kebutuhan hingga deployment.
+            </p>
+            <div class="timeline-tags">
+              <span class="tag">PHP</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">System Analysis</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot">
+            <i class="fa-solid fa-certificate"></i>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-year">2024</div>
+            <h3 class="timeline-title">Self Learning & Projects</h3>
+            <p class="timeline-place"><i class="fa-solid fa-laptop-code"></i> Online Learning</p>
+            <p class="timeline-desc">
+              Belajar mandiri melalui platform online, membangun berbagai proyek untuk mengasah 
+              skill front-end dan back-end development.
+            </p>
+            <div class="timeline-tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">CSS Advanced</span>
+              <span class="tag">Git</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Kontak</span>
+        <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+        <p class="section-subtitle">Mari berkolaborasi dan wujudkan ide menjadi kenyataan</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <h3 class="contact-heading">Hubungi Saya</h3>
+          <p class="contact-text">
+            Saya selalu terbuka untuk peluang baru, kolaborasi proyek, atau sekadar 
+            berdiskusi tentang teknologi. Jangan ragu untuk menghubungi saya!
+          </p>
+          <div class="contact-items">
+            <a href="mailto:rizkikurnia309@gmail.com" class="contact-item">
+              <div class="contact-icon">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <span class="contact-item-label">Email</span>
+                <span class="contact-item-value">rizkikurnia309@gmail.com</span>
+              </div>
+            </a>
+            <a href="#" class="contact-item">
+              <div class="contact-icon">
+                <i class="fa-brands fa-linkedin"></i>
+              </div>
+              <div>
+                <span class="contact-item-label">LinkedIn</span>
+                <span class="contact-item-value">linkedin.com/in/username</span>
+              </div>
+            </a>
+            <a href="#" class="contact-item">
+              <div class="contact-icon">
+                <i class="fa-brands fa-github"></i>
+              </div>
+              <div>
+                <span class="contact-item-label">GitHub</span>
+                <span class="contact-item-value">github.com/username</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrapper reveal-right">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-group">
+              <div class="form-field">
+                <label for="name">Nama</label>
+                <div class="input-wrapper">
+                  <i class="fa-solid fa-user"></i>
+                  <input type="text" id="name" name="name" placeholder="John Doe" autocomplete="off" />
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="email">Email</label>
+                <div class="input-wrapper">
+                  <i class="fa-solid fa-envelope"></i>
+                  <input type="email" id="email" name="email" placeholder="john@example.com" autocomplete="off" />
+                </div>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="subject">Subjek</label>
+              <div class="input-wrapper">
+                <i class="fa-solid fa-tag"></i>
+                <input type="text" id="subject" name="subject" placeholder="Kolaborasi Proyek" autocomplete="off" />
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="message">Pesan</label>
+              <div class="input-wrapper textarea-wrapper">
+                <i class="fa-solid fa-comment"></i>
+                <textarea id="message" name="message" rows="5" placeholder="Tulis pesan Anda di sini..."></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary w-full">
+              <span>Kirim Pesan</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+            <div class="form-success" id="form-success">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Pesan berhasil dikirim! Saya akan segera menghubungi Anda.</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-name">RK</span>
+        <span class="logo-bracket">/&gt;</span>
+      </div>
+      <p class="footer-text">
+        Designed &amp; Built with <i class="fa-solid fa-heart"></i> by <span class="gradient-text">Rizky Kurnia</span>
+      </p>
+      <div class="footer-socials">
+        <a href="#" class="social-link"><i class="fa-brands fa-github"></i></a>
+        <a href="#" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+      <p class="footer-copy">© 2026 All rights reserved.</p>
+    </div>
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+      <i class="fa-solid fa-chevron-up"></i>
+    </button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
